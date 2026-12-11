@@ -18,23 +18,15 @@ vendor/firmware/calliope_iva.bin
 vendor/firmware/dax_param.bin
 
 ## Camera
-vendor/lib/hw/camera.exynos9611.so
-vendor/lib/libexynoscamera_plugin.so
 vendor/lib64/hw/camera.exynos9611.so
 vendor/lib64/libexynoscamera_plugin.so
 
 ## Camera dependencies
-vendor/lib/libSEF.quram.so
-vendor/lib/libsensorlistener.so
-vendor/lib/libuniapi.so
-vendor/lib/libuniplugin.so
-vendor/lib64/libSEF.quram.so
 vendor/lib64/libsensorlistener.so
 vendor/lib64/libuniapi.so
 vendor/lib64/libuniplugin.so
 
 ## Camera Dummy Libs
-vendor/lib/libexynoscamera3.so;DUMMY_SHARED_LIB
 vendor/lib64/libexynoscamera3.so;DUMMY_SHARED_LIB
 
 ## Camera Firmware
