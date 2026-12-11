@@ -112,6 +112,7 @@ TARGET_USES_VULKAN := true
 ## Kernel
 BOARD_KERNEL_IMAGE_NAME := Image
 TARGET_KERNEL_SOURCE := kernel/samsung/gta4xl
+BOARD_KERNEL_CMDLINE += androidboot.selinux=permissive
 
 ## Keymaster
 $(call soong_config_set,samsungVars,target_keymaster4_library,//vendor/samsung/gta4xl-common:libskeymaster4device)
