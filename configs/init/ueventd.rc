@@ -241,3 +241,4 @@
 # Grip Sensor
 /dev/input/event*				0660	system	input
 /sys/devices/virtual/input/input*   enable      0660	system	input
+/dev/ion                  0666   system     graphics
